@@ -26,7 +26,7 @@
       ;(function () {
         try {
           var saved = localStorage.getItem('theme')
-          var dark = saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          var dark = saved === 'dark'
           if (dark) {
             document.documentElement.classList.add('dark')
             var meta = document.querySelector('meta[name="theme-color"]')
